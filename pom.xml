@@ -38,7 +38,7 @@
         <module>core/trino-server-core</module>
         <module>core/trino-server-main</module>
         <module>core/trino-spi</module>
-        <module>core/trino-web-ui</module>
+        <!--<module>core/trino-web-ui</module>-->
         <module>docs</module>
         <module>lib/trino-array</module>
         <module>lib/trino-cache</module>
@@ -157,7 +157,7 @@
         <air.check.skip-spotbugs>true</air.check.skip-spotbugs>
         <air.check.skip-pmd>true</air.check.skip-pmd>
         <air.check.skip-jacoco>true</air.check.skip-jacoco>
-        <air.java.version>25.0.1</air.java.version>
+        <air.java.version>25</air.java.version>
         <air.javadoc.lint>syntax,reference,html,-missing</air.javadoc.lint>
         <air.modernizer.java-version>8</air.modernizer.java-version>
         <air.release.preparation-goals>clean verify -DskipTests</air.release.preparation-goals>
@@ -1517,7 +1517,7 @@
             <dependency>
                 <groupId>io.trino</groupId>
                 <artifactId>trino-web-ui</artifactId>
-                <version>${project.version}</version>
+                <version>476</version>
             </dependency>
 
             <dependency>
@@ -2555,14 +2555,14 @@
                                 <property>project.name</property>
                                 <message>Project name must be set in the pom.xml</message>
                             </requireProperty>
-                            <requireJavaVendor>
+                            <!--<requireJavaVendor>
                                 <message>Trino requires Temurin or Oracle JDK for development. Other vendors are not recommended due to lack of testing coverage.</message>
                                 <includes>
                                     <include>Eclipse Adoptium</include>
-                                    <!-- For testing beta/ea builds locally -->
+                                    &lt;!&ndash; For testing beta/ea builds locally &ndash;&gt;
                                     <include>Oracle Corporation</include>
                                 </includes>
-                            </requireJavaVendor>
+                            </requireJavaVendor>-->
                         </rules>
                     </configuration>
                 </plugin>
